@@ -1,6 +1,6 @@
 {
   "name": "mobile-visual",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "description": "Melhora o visual de apps Android e iOS (smartphone e tablet) em SwiftUI, Jetpack Compose e Kotlin/Compose Multiplatform: hierarquia visual, grade de 8pt e escala tipográfica, imagem de ponta a ponta, camadas/Liquid Glass e luz ambiente."
 }
