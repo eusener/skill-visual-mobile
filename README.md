@@ -26,3 +26,7 @@ Para testar a partir de um clone local, sem instalar: `claude --plugin-dir ./mob
 
 - `mobile-visual/skills/*/SKILL.md` — uma skill por melhoria, mais a orquestradora `polish`.
 - `mobile-visual/references/` — detecção de stack e regras de smartphone/tablet, compartilhadas pelas skills.
+
+## Licença
+
+MIT — veja [LICENSE](LICENSE).
