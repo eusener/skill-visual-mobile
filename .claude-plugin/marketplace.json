@@ -1,0 +1,11 @@
+{
+  "name": "skill-visual-mobile",
+  "owner": { "name": "eusener" },
+  "plugins": [
+    {
+      "name": "mobile-visual",
+      "source": "./mobile-visual",
+      "description": "Melhora o visual de apps Android e iOS (smartphone e tablet): hierarquia, grade de 8pt, escala tipográfica, imagem de ponta a ponta, camadas/Liquid Glass e luz ambiente."
+    }
+  ]
+}
